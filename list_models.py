@@ -1,7 +1,7 @@
 import google.generativeai as genai
 import os
 
-genai.configure(api_key='AIzaSyBPk7MRzSYz7TlhAa2H5kjsd0h6x3RuQHQ')
+genai.configure(api_key='')
 
 for model in genai.list_models():
     print(f"Name: {model.name}")
